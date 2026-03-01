@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Cinzel", serif;
+  
+  --color-luxury-gold: #C6A87C;
+  --color-luxury-gold-hover: #B09265;
+  --color-luxury-black: #0F172A;
+  --color-luxury-charcoal: #1E293B;
+  --color-luxury-cream: #F9F9F9;
+  --color-luxury-sand: #F4F1EA;
+  --color-luxury-white: #FFFFFF;
+}
+
+body {
+  background-color: var(--color-luxury-white);
+  color: var(--color-luxury-black);
+}
